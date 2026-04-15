@@ -1,0 +1,13 @@
+[Unit]
+Description=tg-opencode Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/tg-opencode -config /etc/tg-opencode/config.yaml
+Restart=always
+RestartSec=5
+User=%i
+
+[Install]
+WantedBy=multi-user.target

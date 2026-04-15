@@ -1,0 +1,15 @@
+# tg-opencode configuration
+
+telegram:
+  bot_token: "YOUR_BOT_TOKEN_HERE"
+  allowed_chat_ids:
+    - 123456789 # твой chat_id (узнать у @userinfobot)
+
+opencode:
+  binary: "opencode"
+  working_dir: "/Users/mikhailbutorin/programmer/codeg"
+  timeout: 300 # секунд на задачу
+
+service:
+  flush_interval: 3 # секунд между обновлениями прогресса в Telegram
+  max_message_length: 2000
